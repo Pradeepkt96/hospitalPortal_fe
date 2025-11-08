@@ -15,7 +15,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Hospital portal
+          Hospital
         </a>
       </header>
     </div>
